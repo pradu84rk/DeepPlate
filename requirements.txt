@@ -1,0 +1,11 @@
+# DeepPlate: Multi-Task Nutritional Analysis from Food Images
+torch==2.13.0
+timm==1.0.28
+numpy
+pandas
+Pillow
+matplotlib
+scikit-learn
+opencv-python
+jupyter
+ipykernel
